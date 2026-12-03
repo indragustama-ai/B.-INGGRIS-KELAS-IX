@@ -1,0 +1,208 @@
+:root {
+  --emerald: #059669;
+  --emerald-dark: #047857;
+  --soft-green: #ecfdf5;
+  --ocean: #0284c7;
+  --ocean-dark: #0369a1;
+  --soft-blue: #f0f9ff;
+  --dark-forest: #064e3b;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Custom Colors & Utilities */
+.text-emerald { color: var(--emerald) !important; }
+.text-ocean { color: var(--ocean) !important; }
+.text-dark-forest { color: var(--dark-forest) !important; }
+.bg-emerald { background-color: var(--emerald) !important; }
+.bg-ocean { background-color: var(--ocean) !important; }
+.bg-soft-green { background-color: var(--soft-green) !important; }
+.bg-soft-blue { background-color: var(--soft-blue) !important; }
+.bg-dark-forest { background-color: var(--dark-forest) !important; }
+.border-emerald { border-color: var(--emerald) !important; }
+.border-ocean { border-color: var(--ocean) !important; }
+
+.bg-gradient-nature {
+  background: linear-gradient(90deg, var(--emerald), var(--ocean));
+}
+
+/* Buttons */
+.btn-emerald {
+  background-color: var(--emerald);
+  color: #ffffff;
+  border: none;
+  transition: all 0.25s ease;
+}
+
+.btn-emerald:hover:not(:disabled) {
+  background-color: var(--emerald-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-emerald:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.btn-outline-emerald {
+  border: 2px solid var(--emerald);
+  color: var(--emerald);
+  background-color: #ffffff;
+}
+
+.btn-outline-emerald:hover {
+  background-color: var(--soft-green);
+  color: var(--emerald-dark);
+}
+
+.btn-ocean {
+  background-color: var(--ocean);
+  color: #ffffff;
+  border: none;
+}
+
+.btn-ocean:hover:not(:disabled) {
+  background-color: var(--ocean-dark);
+  color: #ffffff;
+}
+
+/* Cards & Components */
+.islamic-quote-box {
+  background-color: var(--soft-green);
+  border-left: 4px solid var(--emerald);
+}
+
+.icon-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.objective-item {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.objective-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Nav Pills Material */
+#materialTabs .nav-link {
+  color: #475569;
+  transition: all 0.2s ease;
+}
+
+#materialTabs .nav-link.active {
+  background-color: var(--emerald);
+  color: #ffffff;
+}
+
+/* Reading Text Styling */
+.reading-text p {
+  line-height: 1.8;
+  font-size: 1.02rem;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+/* Quiz Options */
+.option-btn {
+  text-align: left;
+  padding: 14px 18px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--ocean);
+  background-color: var(--soft-blue);
+}
+
+.option-btn.correct {
+  border-color: #16a34a !important;
+  background-color: #dcfce7 !important;
+  color: #14532d !important;
+  font-weight: 600;
+}
+
+.option-btn.wrong {
+  border-color: #dc2626 !important;
+  background-color: #fee2e2 !important;
+  color: #7f1d1d !important;
+}
+
+.option-letter {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #f1f5f9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.option-btn.correct .option-letter {
+  background-color: #16a34a;
+  color: white;
+}
+
+.option-btn.wrong .option-letter {
+  background-color: #dc2626;
+  color: white;
+}
+
+/* Score Display */
+.score-display {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 8px solid var(--emerald);
+  background-color: var(--soft-green);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(5, 150, 105, 0.15);
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-illustration {
+  max-height: 330px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
